@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Pablodev</title>
+    <link rel="stylesheet" href="/styles/contact_Me.css">
+    <link rel="stylesheet" href="/styles/responsive.css">
+    <link rel="icon" type="image/png" href="/src/logo_P.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.emailjs.com/sdk/latest/email.min.js"></script>
+</head>
+
+<style>
+/* Estilos para navegadores WebKit (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  width: 10px; /* Ancho de la barra vertical */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #034dd6; /* Color del pulgar */
+  border-radius: 8px; /* Bordes redondeados */
+  border: 3px solid transparent; /* Espacio alrededor */
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent; /* Color de la pista */
+  border-radius: 6px;
+}
+
+</style>
+<body>
+    
+    <div class="container_Body">
+        <div class="sidebarNavbarContainer">
+            <div class="sidebarHeader">
+                <header>
+                    <span> Pablo Altuve</span>
+                    @pabloaltuvedev
+                </header>
+
+                <div class="navabrLinksHeader">
+                    <a href="/index.html">
+                        <div class="link_Header">
+                            <i class="ri-book-open-line"></i>
+                            Panel Principal
+                        </div>
+                    </a>
+                    <a href="/pages/about_Me.html">
+                        <div class="link_Header">
+                            <i class="ri-user-line"></i>
+                            Sobre Mi
+                        </div>
+                    </a>
+                    <a href="/pages/projects.html">
+                        <div class="link_Header">
+                            <i class="ri-book-2-line"></i>
+                            Projectos
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="sidebar_Footer">
+                <div class="footerContainerLinks">
+                    <div class="links_Footer">
+                        <i class="ri-github-line"></i>
+                         @pabloaltuvedev
+                    </div>
+                    <div class="links_Footer">
+                        <i class="ri-functions"></i>
+                        pabloaltuvehernandez@gmail.com
+                    </div>
+                    <div class="links_Footer">
+                        <i class="ri-map-pin-2-line"></i>
+                        San Felipe, Venezuela
+                    </div>
+                </div>
+
+                <div class="contact_Footer">
+                    <a href="/pages/contact_Me.html" style="width: 100%;"><button>Contactame</button></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="containerMainOverview">
+            <div class="container_Contact">
+                <header>
+                    <span>Conctactame</span>
+                    ¿Tienes un trabajo para mi? Me encantataria saber mas de ti. 
+                </header>
+
+                <div class="containerForm">
+                    <div class="wrrapperContactForm">
+                        <div class="contactHeader">
+                            <span><i class="ri-mail-line"></i> Enviame un Mensaje</span>
+                            Completa el formulario y sabras sobre mi
+                        </div>
+
+                        <div class="form_Container">
+                            <form action="" class="contactForm">
+                                <label for="">
+                                    <span><i class="ri-user-line"></i> Nombre Completo</span>
+                                    <input type="text" name="" id="agree_Name" placeholder="Tu Nombre Completo" required>
+                                </label>
+                                <label for="">
+                                    <span><i class="ri-mail-line"></i> Correo Completo</span>
+                                    <input type="email" name="" id="agree_Email" placeholder="tu@email.com" required>
+                                </label>
+                                <label for="">
+                                    <span><i class="ri-chat-4-line"></i> Mensaje</span>
+                                    <textarea 
+                                    name="" 
+                                    id="agree_Messaje" 
+                                    cols="30" 
+                                    rows="7"
+                                    placeholder="Que tienes planeado para mi..."
+                                    required
+                                    ></textarea>
+                                </label>
+
+                                <button type="submit"><i class="ri-send-plane-fill"></i> Enviar Mensaje</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="containerMessajesNoti">
+                <div class="messageSend">
+                    <i class="ri-checkbox-circle-fill"></i> 
+                    ¡Mensaje enviado correctamente! lo leere los rapido posible
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript"
+    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script> 
+   <script src="/script/contact.js"></script>
+</body>
+</html>

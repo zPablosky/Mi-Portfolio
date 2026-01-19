@@ -1,0 +1,23 @@
+@media (max-width: 1024px){
+    .containerViewProjects{
+        gap: 10px;
+    }
+
+    .cardProject{
+        width: 305px;
+    }
+
+    .lenguajes_Used_Container button{
+        font-size: 14px;
+        padding: 5px 16px;
+    }
+
+    .visitUser button:nth-child(1){
+        font-size: 14px;
+    }
+
+    .visitUser button:nth-child(2){
+        font-size: 14px;
+    }
+}
+

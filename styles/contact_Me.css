@@ -1,0 +1,318 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lato", sans-serif;
+    background: #0e0e1c;
+    background: linear-gradient(62deg, rgba(14, 14, 28, 1) 37%, rgba(8, 10, 41, 1) 88%);
+}
+
+:root{
+    --color_Fondo:  #1f1f3d;
+    --color_Gradient: linear-gradient(179deg, rgba(30, 30, 46, 1) 25%, rgba(19, 21, 46, 1) 97%); ;
+    --text-Primary: rgb(235, 230, 230);
+    --text-Secundary: rgb(180, 180, 180);
+    --text-gradient: linear-gradient(to right, #5adbfc, #0a57fd);
+    --color_Hover_Fondo: #0481c04f;
+    --color_Hover: linear-gradient(98deg, rgba(3, 98, 145, 1) 25%, rgba(1, 74, 133, 1) 97%);
+}
+
+a{
+    text-decoration: none;
+    color: #000;
+}
+
+.container_Body{
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 32px;
+    padding: 12px;
+}
+
+.sidebarNavbarContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--color_Fondo);
+    background: var(--color_Gradient);
+    border-radius: 12px;
+    height: 96.6vh;
+    position: fixed;
+    animation-name: traslateX-sidebar;
+    animation-duration: 1.5s;
+    animation-timing-function: ease;
+}
+
+.sidebarHeader{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 16px;
+}
+
+.sidebarHeader header{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 16px;
+    color: var(--text-Secundary) ;
+    padding: 0px 16px;
+}
+
+.sidebarHeader header span{
+    background: var(--text-gradient);
+    font-size: 22px;
+    font-weight: 700;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.navabrLinksHeader{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.link_Header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text-Primary);
+    transition: all .3s ease;
+    padding: 8px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.link_Header i{
+    font-size: 24px;
+    color: var(--text-Secundary);
+}
+
+.link_Header:hover{
+    background: var(--color_Hover_Fondo);
+    transition: all .3s ease;
+}
+
+.footerContainerLinks{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-bottom: 1px solid rgb(68, 67, 67);
+    padding: 12px 16px;
+}
+
+.links_Footer{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--text-Secundary);
+    font-weight: 600;
+}
+
+.links_Footer i{
+    font-size: 18px;
+    color: var(--text-Secundary);
+}
+
+.contact_Footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px;
+}
+
+.contact_Footer button{
+    background-color: var(--text-Primary);
+    border: none;
+    padding: 8px;
+    border-radius: 12px;
+    font-size: 20px;
+    width: 100%;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.contact_Footer button:hover{
+    background-color: rgb(221, 218, 218);
+    transition: all .3s ease;
+}
+
+.containerMainOverview{
+    display: grid;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    width: 100%;
+    animation-name: taslateY-Main;
+    animation-timing-function: ease;
+    animation-duration: 1.5s;
+}
+
+.container_Contact{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-left: -60px;
+    padding: 6px 0px;
+}
+
+.container_Contact header, .contactHeader{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+    color: var(--text-Secundary);
+}
+
+.container_Contact header span{
+    background: var(--text-gradient);
+    font-size: 2.2em;
+    font-weight: 700;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.containerForm{
+    display: flex;
+    justify-content: center;
+    padding: 12px 0px;
+}
+
+.wrrapperContactForm{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    background: var(--color_Fondo);
+    background: var(--color_Gradient);
+    width: 65%;
+    max-width: 65%;
+    padding: 18px 24px;
+    border-radius: 10px;
+    border: 1px solid rgba(148, 146, 146, 0.452);
+}
+
+.contactHeader span{
+    color: var(--text-Primary);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.contactHeader span i{
+    color: rgb(48, 118, 248);
+}
+
+.form_Container{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form_Container form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form_Container form label{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form_Container form label span{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-Primary);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.form_Container form label span i{
+    color: rgb(48, 118, 248);
+    font-size: 18px;
+}
+
+.form_Container form label input{
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(148, 146, 146, 0.452);
+    outline: none;
+    font-size: 16px;
+    background-color: rgb(24, 23, 37);
+    color: var(--text-Primary);
+}
+
+.form_Container form label input::placeholder, 
+.form_Container form label textarea::placeholder{
+    color: var(--text-Secundary);
+}
+
+.form_Container form label textarea{
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(148, 146, 146, 0.452);
+    outline: none;
+    font-size: 16px;
+    background-color: rgb(24, 23, 37);
+    color: var(--text-Primary);
+}
+
+.form_Container form button{
+    background-color: var(--text-Primary);
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 16.5px;
+    font-weight: 700;
+    color: rgb(24, 24, 24);
+    cursor: pointer;
+}
+
+.containerMessajesNoti{
+    display: flex;
+    justify-content: right;
+    margin-left: -50px;
+    transition: all .3s ease;
+}
+
+.messageSend{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 290px;
+    background-color: var(--text-Primary);
+    padding: 12px 16px;
+    border-radius: 12px;
+    display: none;
+}
+
+.sussses{
+   display: block;
+}
+
+@keyframes traslateX-sidebar {
+    0%{
+        transform: translateX(-250px);
+    }
+
+    100%{
+        transform: translateX(0px);
+    }
+}
+
+@keyframes taslateY-Main{
+    0%{
+        transform: translateY(-450px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+}
